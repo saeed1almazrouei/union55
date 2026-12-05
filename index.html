@@ -21,6 +21,15 @@ input{font:inherit;padding:12px;border-radius:10px;border:2px solid var(--ink);w
 .q{max-width:700px}.q p{font-size:clamp(20px,4vw,30px);font-weight:600;margin:20px 0}.ans{color:var(--g)}
 .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}.timer{font:800 40px Alexandria;color:var(--r)}
 .en{display:block;direction:ltr;font-size:.75em;font-weight:400;opacity:.85}
+@media(min-width:900px){
+.sadu{height:1.6vh}header{padding:1vh}h1{font-size:6vh;line-height:1.15}h1 .en{font-size:.55em}
+main{max-width:98vw}body{padding-bottom:1vh}
+.teams{gap:1vw;margin-bottom:1.5vh}.team{font-size:1.4vw;padding:1vh}.team .en{display:inline;margin:0 .5em}.q>div:not(.row) .en{display:inline;margin:0 .6em}.q>div b{margin:0 .3em}.score{font-size:6vh;line-height:1.1}.helps button{font-size:1vw;padding:.8vh .8vw}
+.board{grid-template-columns:repeat(6,1fr);gap:.7vw}.cat{padding:.5vw;gap:.5vw;grid-template-rows:auto repeat(3,14.5vh)}.cat h3{font-size:1.45vw;padding:1.2vh .3vw}.cat button{font-size:2.3vw;font-weight:800;padding:0}
+.box{max-width:60vw;padding:2.5vh 2vw;font-size:1.6vw}.box input{font-size:1.4vw;padding:1.5vh}.box button{font-size:1.4vw;padding:1.2vh 2vw}
+.q{max-width:90vw;line-height:1.5}.q p{font-size:2.8vw;margin:1.5vh 0;line-height:1.35}.q .row{margin-top:1vh}.timer{font-size:7vh;line-height:1.2}
+.board+.row button{font-size:1vw;padding:.8vh 1vw}
+}
 </style></head><body><div class="sadu"></div>
 <header><h1 id="h">تحدي الاتحاد <b>٥٥</b><span class="en" dir="ltr">Union Challenge 55</span></h1></header><main id="app"></main>
 <script>
